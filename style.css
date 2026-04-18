@@ -1,0 +1,43 @@
+body {
+    font-family: Verdana, Arial, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    background-color: #D3D3D3;
+}
+
+h1 {
+    font-size: 14px;
+    font-variant: small-caps;
+    color: #ff0000;
+    background-color: #D3D3;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+}
+
+p::first-letter {
+    font-size: 200%;
+}
+
+.income {
+    background-color: #cccccc;
+}
+
+.expense {
+    background-color: #ff0000;
+}
+
+.profit {
+    background-color: #ffff00;
+}
+
+#budgetsummary {
+    background-color: #ffffff;
+    border: dotted;
+    padding: 20px;
+    width: 500px;
+    position: absolute;
+    bottom: 0px;
+    top: 0px;
+    z-index: 1;
+}
